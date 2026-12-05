@@ -6,9 +6,12 @@ lang: fr
 
 # Conditions Générales d'Utilisation — Bodycount
 
-**Version** : 1.0  
-**Date d'entrée en vigueur** : 25 octobre 2026  
-**Éditeur** : Benjamin Merlet, auto-entrepreneur  
+**Version** : 1.3  
+**Date d'entrée en vigueur** : 5 décembre 2026  
+**Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
+**Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
+**SIRET** : 133 276 840 00013  
+**TVA** : TVA non applicable, art. 293 B du CGI  
 **Contact** : contact@shadowappstudio.com
 
 ---
@@ -17,7 +20,7 @@ lang: fr
 
 Bodycount (ci-après « l'Application ») est une application mobile Android permettant à ses utilisateurs de consigner, à titre strictement personnel et privé, des informations relatives à leurs relations intimes.
 
-L'Application est éditée par Benjamin Merlet, auto-entrepreneur domicilié en France (ci-après « l'Éditeur »).
+L'Application est éditée par Benjamin Merlet, entrepreneur individuel (micro-entreprise) exerçant sous le nom commercial ShadowAppStudio, dont l'adresse et le numéro SIRET figurent en tête du présent document (ci-après « l'Éditeur »).
 
 ---
 
@@ -55,30 +58,18 @@ L'utilisateur est seul responsable des données qu'il saisit dans l'Application 
 ## 5. Données personnelles et vie privée
 
 ### 5.1 Données stockées localement
-La majorité des données saisies dans l'Application (partenaires, dates, photos) est stockée **exclusivement sur l'appareil de l'utilisateur**, dans l'espace privé de l'Application, protégé par le chiffrement de l'appareil lorsqu'il est activé. L'Éditeur n'y a aucun accès.
+Les données saisies dans l'Application (partenaires, rencontres, photos, notes, villes) sont stockées **exclusivement sur l'appareil de l'utilisateur**, dans l'espace privé de l'Application, protégé par le chiffrement de l'appareil lorsqu'il est activé. L'Éditeur n'y a aucun accès : l'Application ne les envoie à aucun serveur.
 
-### 5.2 Données transmises au serveur
-Dans le cadre de l'utilisation du service Premium, un compte est créé sur les serveurs de l'Éditeur (hébergés par Railway, États-Unis). Les données transmises se limitent à :
-- L'adresse e-mail ;
-- Le mot de passe, conservé uniquement sous forme d'empreinte ;
-- Le mois et l'année de naissance (vérification de la majorité) ;
-- La langue choisie ;
-- Le statut de l'abonnement.
-
-Aucune donnée relative aux partenaires ou aux rencontres n'est transmise au serveur.
+### 5.2 Aucun compte utilisateur
+L'Application ne demande la création d'aucun compte : ni adresse e-mail, ni mot de passe, ni date de naissance. L'abonnement Premium est acheté sur Google Play et rattaché au compte Google de l'utilisateur, dont l'Éditeur ne reçoit ni le nom ni l'adresse e-mail.
 
 ### 5.3 Droits RGPD
-Conformément au Règlement Général sur la Protection des Données (RGPD - UE 2016/679), vous disposez des droits suivants sur vos données :
-- **Droit d'accès** : obtenir une copie de vos données ;
-- **Droit de rectification** : corriger des données inexactes ;
-- **Droit à l'effacement** : demander la suppression de votre compte et de vos données serveur ;
-- **Droit à la portabilité** : récupérer vos données dans un format structuré ;
-- **Droit d'opposition** : vous opposer à certains traitements.
+Conformément au Règlement Général sur la Protection des Données (RGPD - UE 2016/679), vous disposez notamment des droits d'accès, de rectification, d'effacement, de limitation et d'opposition. Les données de l'Application étant sur votre appareil, vous les consultez, modifiez et supprimez directement dans l'Application ou en la désinstallant. Les données d'achat et de publicité sont détenues par Google, auprès de qui ces droits s'exercent.
 
-Pour exercer ces droits, contactez l'Éditeur à : **contact@shadowappstudio.com**
+Pour toute question, contactez l'Éditeur à : **contact@shadowappstudio.com**
 
 ### 5.4 Conservation des données
-Les données serveur sont conservées tant que le compte est actif. En cas de suppression du compte, elles sont effacées dans un délai de 30 jours.
+Les données de l'Application restent sur l'appareil jusqu'à leur suppression par l'utilisateur ou la désinstallation de l'Application. Elles ne sont pas incluses dans les sauvegardes Android : elles sont perdues en cas de changement d'appareil.
 
 ### 5.5 Publicité et traceurs
 La version gratuite de l'Application affiche une bannière publicitaire fournie par Google AdMob, qui utilise l'identifiant publicitaire de l'appareil. Les annonces ne sont pas personnalisées et, dans l'Espace économique européen, au Royaume-Uni et en Suisse, elles ne sont affichées qu'avec le consentement de l'utilisateur, modifiable à tout moment depuis les options de l'Application. L'abonnement Premium supprime la publicité. L'Application n'utilise aucun autre traceur.
@@ -123,10 +114,12 @@ L'Éditeur se réserve le droit de modifier les présentes CGU à tout moment. L
 
 ## 10. Droit applicable et juridiction compétente
 
-Les présentes CGU sont soumises au **droit français**. En cas de litige, une solution amiable sera recherchée en priorité. À défaut, les tribunaux compétents seront ceux du ressort du domicile de l'Éditeur.
+Les présentes CGU sont soumises au **droit français**. En cas de difficulté, l'utilisateur contacte d'abord l'Éditeur : une solution amiable est recherchée en priorité.
 
-Conformément à l'article L. 612-1 du Code de la consommation, l'utilisateur peut recourir gratuitement à un médiateur de la consommation.
+Conformément aux articles L. 611-1 et suivants du Code de la consommation, le consommateur peut recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d'un litige qui l'oppose à l'Éditeur. Le médiateur ne peut être saisi qu'après une réclamation écrite adressée au préalable à l'Éditeur, à contact@shadowappstudio.com, restée sans réponse satisfaisante ; la saisine doit intervenir dans un délai d'un an à compter de cette réclamation. Médiateur désigné : **CM2C** – Centre de la Médiation de la Consommation de Conciliateurs de justice, 49 rue de Ponthieu, 75008 Paris – <https://www.cm2c.net> – 01 89 47 00 14.
+
+À défaut d'accord, le litige est porté devant les juridictions françaises compétentes, sous réserve des règles impératives de compétence applicables aux consommateurs.
 
 ---
 
-*Dernière mise à jour : 25 octobre 2026*
+*Dernière mise à jour : 5 décembre 2026*

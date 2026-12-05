@@ -6,9 +6,12 @@ lang: fr
 
 # Conditions Générales de Vente — Bodycount Premium
 
-**Version** : 1.0  
-**Date d'entrée en vigueur** : 25 octobre 2026  
-**Éditeur** : Benjamin Merlet, auto-entrepreneur  
+**Version** : 1.3  
+**Date d'entrée en vigueur** : 5 décembre 2026  
+**Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
+**Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
+**SIRET** : 133 276 840 00013  
+**TVA** : TVA non applicable, art. 293 B du CGI  
 **Contact** : contact@shadowappstudio.com
 
 ---
@@ -40,14 +43,12 @@ L'Éditeur se réserve le droit de faire évoluer les fonctionnalités incluses 
 ## 3. Prix et modalités de paiement
 
 ### 3.1 Tarif
-Le Service est proposé au tarif de **2,99 € TTC par mois**.
+Le Service est proposé au tarif de **2,99 € par mois** en France. Dans les autres pays, le prix est fixé dans la devise locale et affiché par Google Play avant l'achat.
 
-L'Éditeur est auto-entrepreneur et, à ce titre, peut être soumis ou non à la TVA selon son régime fiscal au moment de la souscription. Le prix affiché est le prix final.
+TVA non applicable, art. 293 B du CGI. Le prix affiché est le prix final.
 
 ### 3.2 Paiement
-Le paiement est traité par **Stripe** (Stripe, Inc. — prestataire de services de paiement tiers). Les coordonnées bancaires de l'utilisateur ne sont jamais transmises à l'Éditeur.
-
-Le paiement est effectué par carte bancaire via une page de paiement sécurisée hébergée par Stripe.
+L'abonnement est acheté et payé **sur Google Play**, avec le compte Google de l'utilisateur et le moyen de paiement qui y est enregistré. Le paiement est traité par Google selon ses propres conditions ; les coordonnées bancaires de l'utilisateur ne sont jamais transmises à l'Éditeur.
 
 ---
 
@@ -57,10 +58,13 @@ Le paiement est effectué par carte bancaire via une page de paiement sécurisé
 L'abonnement est souscrit pour une durée d'un mois, renouvelable automatiquement par tacite reconduction.
 
 ### 4.2 Renouvellement automatique
-L'abonnement est renouvelé automatiquement à la date anniversaire de chaque période. L'utilisateur est débité du montant correspondant sans action supplémentaire de sa part.
+L'abonnement est renouvelé automatiquement à la date anniversaire de chaque période. Google Play débite l'utilisateur du montant correspondant sans action supplémentaire de sa part.
 
 ### 4.3 Résiliation
-L'utilisateur peut résilier son abonnement à tout moment depuis l'écran Premium de l'Application (bouton « Annuler l'abonnement »). La résiliation prend effet à la fin de la période en cours : l'accès aux fonctionnalités Premium est maintenu jusqu'à cette date, sans remboursement au prorata.
+L'utilisateur peut résilier son abonnement à tout moment dans Google Play (*Paiements et abonnements* → *Abonnements*), accessible aussi depuis l'écran Premium de l'Application. La résiliation prend effet à la fin de la période en cours : l'accès aux fonctionnalités Premium est maintenu jusqu'à cette date, sans remboursement au prorata. Désinstaller l'Application ne résilie pas l'abonnement.
+
+### 4.4 Restauration
+L'abonnement est rattaché au compte Google de l'utilisateur. Il est reconnu automatiquement sur tout appareil Android connecté à ce compte, après installation de l'Application.
 
 ---
 
@@ -74,9 +78,9 @@ En souscrivant au Service, l'utilisateur reconnaît expressément renoncer à so
 
 ## 6. Politique de remboursement
 
-En dehors du droit de rétractation (voir article 5), aucun remboursement ne sera effectué pour une période d'abonnement déjà commencée.
+En dehors du droit de rétractation (voir article 5), aucun remboursement n'est dû pour une période d'abonnement déjà commencée.
 
-Toutefois, en cas de dysfonctionnement grave et avéré imputable à l'Éditeur, un remboursement partiel ou total pourra être accordé à titre commercial, sur demande adressée à **contact@shadowappstudio.com**.
+Les demandes de remboursement se font auprès de **Google Play**, selon ses règles de remboursement (<https://support.google.com/googleplay/answer/2479637>). En cas de dysfonctionnement grave et avéré imputable à l'Éditeur, l'utilisateur peut aussi écrire à **contact@shadowappstudio.com** : un remboursement partiel ou total pourra être accordé à titre commercial, par l'intermédiaire de Google Play.
 
 ---
 
@@ -92,14 +96,14 @@ En cas d'interruption définitive du Service pour des raisons autres qu'une faut
 
 Toute réclamation doit être adressée à **contact@shadowappstudio.com**. L'Éditeur s'engage à y répondre dans un délai de 15 jours ouvrés.
 
-En cas de litige non résolu à l'amiable, l'utilisateur peut saisir gratuitement le médiateur de la consommation compétent conformément aux articles L. 611-1 et suivants du Code de la consommation.
+Conformément aux articles L. 611-1 et suivants du Code de la consommation, le consommateur peut recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d'un litige qui l'oppose à l'Éditeur. Le médiateur ne peut être saisi qu'après une réclamation écrite adressée au préalable à l'Éditeur, à contact@shadowappstudio.com, restée sans réponse satisfaisante ; la saisine doit intervenir dans un délai d'un an à compter de cette réclamation. Médiateur désigné : **CM2C** – Centre de la Médiation de la Consommation de Conciliateurs de justice, 49 rue de Ponthieu, 75008 Paris – <https://www.cm2c.net> – 01 89 47 00 14.
 
 ---
 
 ## 9. Droit applicable
 
-Les présentes CGV sont soumises au **droit français**. Les tribunaux compétents seront ceux du ressort du domicile de l'Éditeur.
+Les présentes CGV sont soumises au **droit français**. À défaut d'accord amiable, le litige est porté devant les juridictions françaises compétentes, sous réserve des règles impératives de compétence applicables aux consommateurs.
 
 ---
 
-*Dernière mise à jour : 25 octobre 2026*
+*Dernière mise à jour : 5 décembre 2026*

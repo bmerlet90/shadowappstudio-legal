@@ -6,7 +6,7 @@ lang: fr
 
 # Conditions Générales d'Utilisation — Bodycount
 
-**Version** : 1.3  
+**Version** : 1.4  
 **Date d'entrée en vigueur** : 5 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
@@ -91,24 +91,32 @@ Toute reproduction, distribution ou modification sans l'accord écrit préalable
 
 L'Éditeur s'efforce de maintenir l'Application disponible en permanence, mais ne garantit pas une disponibilité ininterrompue. Des interruptions peuvent survenir pour des raisons de maintenance, de mise à jour ou de force majeure.
 
-L'Éditeur se réserve le droit de modifier, suspendre ou interrompre l'Application à tout moment, sans préavis ni indemnité.
+L'Éditeur peut faire évoluer, suspendre ou arrêter l'Application. Sauf urgence, raison de sécurité ou obligation légale, il en informe les utilisateurs avec un préavis raisonnable, dans l'Application ou sur sa fiche Google Play.
+
+En cas d'arrêt définitif du Service Premium, les abonnés sont remboursés au prorata de la période payée non utilisée, dans les conditions de l'article 7 des Conditions Générales de Vente, sans préjudice des droits que la loi leur reconnaît.
 
 ---
 
 ## 8. Limitation de responsabilité
 
-L'Application est fournie **« en l'état »**. L'Éditeur ne saurait être tenu responsable :
+L'Application est fournie **« en l'état »**. Dans la mesure permise par la loi, l'Éditeur n'est pas responsable :
 - De la perte de données consécutive à la désinstallation de l'Application ou à un changement d'appareil ;
 - Des dommages directs ou indirects résultant de l'utilisation ou de l'impossibilité d'utiliser l'Application ;
 - Des contenus saisis par l'utilisateur.
 
-La responsabilité de l'Éditeur est limitée au montant payé par l'utilisateur au cours des 12 derniers mois.
+Dans la même mesure, la responsabilité de l'Éditeur est limitée au montant payé par l'utilisateur au cours des 12 derniers mois.
+
+Aucune stipulation des présentes CGU n'exclut ni ne limite la responsabilité de l'Éditeur en cas de dommage corporel, de faute lourde ou de faute dolosive, ni ne prive l'utilisateur des droits que la loi lui reconnaît de manière impérative, notamment en tant que consommateur.
 
 ---
 
 ## 9. Modifications des CGU
 
-L'Éditeur se réserve le droit de modifier les présentes CGU à tout moment. Les utilisateurs seront informés des modifications par une notification dans l'Application. La poursuite de l'utilisation après modification vaut acceptation des nouvelles CGU.
+L'Éditeur peut modifier les présentes CGU. Chaque nouvelle version est numérotée, datée et publiée à l'adresse indiquée dans la fiche Google Play de l'Application.
+
+Toute modification importante est notifiée à l'avance, avant son entrée en vigueur, dans l'Application ou sur la fiche Google Play. L'utilisateur qui la refuse peut cesser d'utiliser l'Application, la désinstaller et, le cas échéant, résilier son abonnement ; à défaut, la poursuite de l'utilisation après l'entrée en vigueur vaut acceptation de la nouvelle version.
+
+Pour un abonnement Premium en cours, une modification qui le concerne prend effet au renouvellement suivant.
 
 ---
 

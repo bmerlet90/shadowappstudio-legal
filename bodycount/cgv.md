@@ -6,7 +6,7 @@ lang: fr
 
 # Conditions Générales de Vente — Bodycount Premium
 
-**Version** : 1.3  
+**Version** : 1.4  
 **Date d'entrée en vigueur** : 5 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
@@ -70,9 +70,11 @@ L'abonnement est rattaché au compte Google de l'utilisateur. Il est reconnu aut
 
 ## 5. Droit de rétractation
 
-Conformément à l'article L. 221-28 du Code de la consommation, **le droit de rétractation ne s'applique pas** aux contenus numériques fournis sur un support immatériel dont l'exécution a commencé avec l'accord préalable du consommateur, lequel a renoncé expressément à son droit de rétractation.
+Le consommateur dispose en principe d'un délai de **14 jours** à compter de la souscription pour se rétracter, sans avoir à se justifier.
 
-En souscrivant au Service, l'utilisateur reconnaît expressément renoncer à son droit de rétractation de 14 jours dès lors que l'accès aux fonctionnalités Premium est immédiatement activé.
+Conformément à l'article L. 221-28, 13° du Code de la consommation, ce droit ne peut plus être exercé lorsque l'exécution du Service a commencé, avant la fin de ce délai, **après accord préalable exprès du consommateur et renoncement exprès à son droit de rétractation**. À défaut de cet accord et de ce renoncement exprès, le droit de rétractation de 14 jours s'applique.
+
+Pour se rétracter, le consommateur adresse une déclaration dénuée d'ambiguïté à **contact@shadowappstudio.com** ou demande le remboursement à Google Play (article 6). Le remboursement intervient au plus tard dans les 14 jours suivant la rétractation, par l'intermédiaire de Google Play.
 
 ---
 
@@ -86,9 +88,11 @@ Les demandes de remboursement se font auprès de **Google Play**, selon ses règ
 
 ## 7. Suspension et résiliation par l'Éditeur
 
-L'Éditeur se réserve le droit de suspendre ou résilier l'accès au Service en cas de violation des CGU, sans préavis ni remboursement.
+L'Éditeur peut suspendre ou résilier l'accès au Service en cas de manquement grave de l'utilisateur aux CGU. Sauf urgence, l'utilisateur est préalablement invité à y remédier.
 
-En cas d'interruption définitive du Service pour des raisons autres qu'une faute de l'utilisateur, les abonnés actifs seront remboursés au prorata de la période restante.
+L'Éditeur peut faire évoluer le Service. Sauf urgence, raison de sécurité ou obligation légale, il informe les abonnés de toute évolution importante ou de l'arrêt du Service avec un préavis raisonnable, dans l'Application ou sur sa fiche Google Play ; une modification des conditions de l'abonnement prend effet au renouvellement suivant.
+
+En cas d'arrêt définitif du Service pour une raison autre qu'un manquement de l'utilisateur, les abonnés actifs sont remboursés au prorata de la période payée non utilisée, sans préjudice des droits que la loi leur reconnaît.
 
 ---
 

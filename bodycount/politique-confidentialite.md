@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité — Bodycount
 
-**Version** : 1.3  
-**Dernière mise à jour** : 2 décembre 2026  
+**Version** : 1.4  
+**Dernière mise à jour** : 5 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -68,7 +68,7 @@ La version gratuite affiche une bannière fournie par **Google AdMob** (Google I
 
 Ce que cela implique :
 
-- **Les annonces ne sont pas personnalisées** : elles ne sont pas ciblées selon vos centres d'intérêt, et l'Application limite le contenu des annonces (pas d'annonces pour public adulte).
+- **Les annonces ne sont pas personnalisées** : elles ne sont pas ciblées selon vos centres d'intérêt, et, l'Application étant réservée aux adultes, des annonces destinées à un public adulte peuvent s'afficher (par exemple pour des boissons alcoolisées). Les contenus sexuels explicites restent interdits par les règles de Google.
 - **Nous ne transmettons à Google aucune donnée saisie dans l'Application** (partenaires, dates, photos, notes, villes, etc.).
 - En revanche, le simple fait que Google reçoive des informations techniques depuis cette Application lui permet de savoir qu'elle est installée sur votre appareil. Si cela vous gêne, passez à Premium : aucune donnée n'est alors envoyée à Google pour la publicité.
 - Google utilise ces données pour diffuser et mesurer les annonces, et pour prévenir la fraude. Il agit comme **responsable de traitement distinct** pour ces finalités. Voir <https://policies.google.com/technologies/partner-sites> et <https://policies.google.com/privacy>.
@@ -168,4 +168,4 @@ Cette politique peut évoluer, par exemple si une fonction ou un prestataire cha
 
 ---
 
-*Dernière mise à jour : 2 décembre 2026*
+*Dernière mise à jour : 5 décembre 2026*

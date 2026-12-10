@@ -6,8 +6,8 @@ lang: en
 
 # Privacy Policy — Bodycount
 
-**Version**: 1.3  
-**Last updated**: 2 December 2026  
+**Version**: 1.4  
+**Last updated**: 5 December 2026  
 **Data controller**: Benjamin Merlet, sole proprietorship (micro-enterprise), trading as ShadowAppStudio  
 **Address**: 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET**: 133 276 840 00013  
@@ -68,7 +68,7 @@ The free version shows a banner served by **Google AdMob** (Google Ireland Limit
 
 What this means:
 
-- **Ads are not personalised**: they are not targeted using your interests, and the App restricts ad content (no ads aimed at an adult audience).
+- **Ads are not personalised**: they are not targeted using your interests, and, since the App is for adults only, ads aimed at an adult audience may be shown (for example for alcoholic drinks). Sexually explicit content remains prohibited by Google's rules.
 - **We pass no data entered in the App to Google** (partners, dates, photos, ratings, cities, etc.).
 - However, the mere fact that Google receives technical information from this App lets it know the App is installed on your device. If that bothers you, switch to Premium: no data is then sent to Google for advertising.
 - Google uses this data to serve and measure ads and to prevent fraud. It acts as a **separate data controller** for these purposes. See <https://policies.google.com/technologies/partner-sites> and <https://policies.google.com/privacy>.
@@ -168,4 +168,4 @@ This policy may change, for example if a feature or a provider changes. The vers
 
 ---
 
-*Last updated: 2 December 2026*
+*Last updated: 5 December 2026*

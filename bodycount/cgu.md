@@ -6,8 +6,8 @@ lang: fr
 
 # Conditions Générales d'Utilisation — Bodycount
 
-**Version** : 1.4  
-**Date d'entrée en vigueur** : 5 décembre 2026  
+**Version** : 1.5  
+**Date d'entrée en vigueur** : 14 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -53,6 +53,13 @@ Il est interdit de :
 ### 4.3 Responsabilité de l'utilisateur
 L'utilisateur est seul responsable des données qu'il saisit dans l'Application et de l'utilisation qu'il en fait. L'Éditeur ne peut être tenu responsable d'un usage contraire aux présentes CGU.
 
+### 4.4 Carte et recherche de ville (services de tiers)
+La carte de l'Application est fournie par **Google Maps**. En l'utilisant, l'utilisateur accepte les Conditions d'utilisation supplémentaires de Google Maps / Google Earth (<https://maps.google.com/help/terms_maps/>) ; les données nécessaires à l'affichage de la carte sont traitées par Google selon les Règles de confidentialité de Google (<https://policies.google.com/privacy>).
+
+La recherche de ville utilise le service **Photon**, exploité par Komoot GmbH, et les données d'**OpenStreetMap**, © les contributeurs d'OpenStreetMap, disponibles sous la licence Open Database License (ODbL) : <https://www.openstreetmap.org/copyright>.
+
+Ces services sont fournis par des tiers : l'Éditeur ne garantit ni leur disponibilité ni l'exactitude de leurs données. Les attributions et les licences des bibliothèques open source intégrées à l'Application sont consultables dans l'écran « Licences et attributions » des options de l'Application.
+
 ---
 
 ## 5. Données personnelles et vie privée
@@ -81,7 +88,7 @@ Les données traitées, leurs finalités, leurs destinataires et leurs durées d
 
 ## 6. Propriété intellectuelle
 
-L'Application, son code source, son design, ses icônes et l'ensemble de ses composants sont la propriété exclusive de l'Éditeur et sont protégés par les lois françaises et internationales relatives à la propriété intellectuelle.
+L'Application, son code source, son design, ses icônes et l'ensemble de ses composants sont la propriété exclusive de l'Éditeur, à l'exception des composants et des données de tiers, qui restent soumis à leurs propres licences (voir l'article 4.4), et sont protégés par les lois françaises et internationales relatives à la propriété intellectuelle.
 
 Toute reproduction, distribution ou modification sans l'accord écrit préalable de l'Éditeur est strictement interdite.
 
@@ -130,4 +137,4 @@ Conformément aux articles L. 611-1 et suivants du Code de la consommation, le c
 
 ---
 
-*Dernière mise à jour : 5 décembre 2026*
+*Dernière mise à jour : 14 décembre 2026*

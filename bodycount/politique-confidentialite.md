@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité — Bodycount
 
-**Version** : 1.4  
-**Dernière mise à jour** : 5 décembre 2026  
+**Version** : 1.5  
+**Dernière mise à jour** : 15 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -22,7 +22,7 @@ lang: fr
 - **Vos données intimes restent sur votre téléphone.** Partenaires, dates, notes, commentaires, photos, villes et préférences sont enregistrés uniquement sur votre appareil. L'Éditeur n'y a pas accès, et l'Application ne les envoie à aucun serveur, ni le sien ni celui de Google.
 - **Aucun compte à créer.** L'Application ne demande ni adresse e-mail, ni mot de passe, ni date de naissance.
 - **Premium s'achète sur Google Play.** L'abonnement est rattaché à votre compte Google ; l'Éditeur ne reçoit ni votre nom, ni votre adresse e-mail, ni vos données de paiement.
-- **La version gratuite affiche une bannière publicitaire** (Google AdMob). Les annonces ne sont pas personnalisées. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement.
+- **La version gratuite affiche une bannière publicitaire** (Google AdMob). Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires, listés dans son formulaire de consentement. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, ce formulaire vous demande d'abord votre consentement ; si vous refusez, Google peut encore afficher des annonces limitées, ou aucune annonce.
 - **Premium n'affiche aucune publicité** : le module publicitaire n'est même pas démarré.
 - **L'Application est réservée aux personnes majeures** (18 ans et plus).
 
@@ -71,7 +71,8 @@ Ce que cela implique :
 - **Les annonces ne sont pas personnalisées** : elles ne sont pas ciblées selon vos centres d'intérêt, et, l'Application étant réservée aux adultes, des annonces destinées à un public adulte peuvent s'afficher (par exemple pour des boissons alcoolisées). Les contenus sexuels explicites restent interdits par les règles de Google.
 - **Nous ne transmettons à Google aucune donnée saisie dans l'Application** (partenaires, dates, photos, notes, villes, etc.).
 - En revanche, le simple fait que Google reçoive des informations techniques depuis cette Application lui permet de savoir qu'elle est installée sur votre appareil. Si cela vous gêne, passez à Premium : aucune donnée n'est alors envoyée à Google pour la publicité.
-- Google utilise ces données pour diffuser et mesurer les annonces, et pour prévenir la fraude. Il agit comme **responsable de traitement distinct** pour ces finalités. Voir <https://policies.google.com/technologies/partner-sites> et <https://policies.google.com/privacy>.
+- Google utilise ces données pour diffuser et mesurer les annonces, et pour prévenir la fraude. Il agit comme **responsable de traitement distinct** pour ces finalités.
+- **Partenaires publicitaires.** Pour choisir les annonces et en enchérir, Google peut faire appel à des partenaires publicitaires (annonceurs, acheteurs et prestataires techniques), qui peuvent stocker ou lire des informations sur votre appareil. Le formulaire de consentement de Google en donne la liste (lien « Liste des partenaires ») et permet de les accepter ou de les refuser un par un (« Gérer les options ») ; il est accessible à tout moment depuis *Options* → **Confidentialité publicitaire** (voir §4). Voir <https://policies.google.com/technologies/partner-sites> et <https://policies.google.com/privacy>.
 - **Base légale :** votre **consentement** (art. 6.1.a RGPD et directive ePrivacy), recueilli par un formulaire de Google dans l'Espace économique européen, au Royaume-Uni et en Suisse. Dans les autres régions, l'intérêt légitime de financer l'Application gratuite, dans le respect de la loi locale.
 
 ### 3.4 Carte et position (Premium)
@@ -90,7 +91,7 @@ L'Éditeur n'exploite **aucun serveur** pour l'Application et n'utilise **aucun 
 
 ## 4. Publicité : vos choix
 
-- **Consentement (Espace économique européen, Royaume-Uni, Suisse).** Un formulaire s'affiche avant la première annonce. Vous pouvez refuser : l'Application reste utilisable.
+- **Consentement (Espace économique européen, Royaume-Uni, Suisse).** Un formulaire de Google s'affiche avant la première annonce. Vous pouvez tout refuser, ou n'accepter que certaines finalités et certains partenaires. L'Application reste utilisable dans tous les cas. Après un refus, Google peut encore afficher des **annonces limitées** : sans personnalisation ni identifiant propre à l'appareil, avec seulement les données techniques nécessaires à leur affichage et à la lutte contre la fraude (adresse IP, par exemple). Il peut aussi n'afficher aucune annonce.
 - **Modifier votre choix à tout moment** : *Options* (icône d'engrenage) → **Confidentialité publicitaire**. Cette ligne n'apparaît que si votre région l'impose.
 - **Identifiant publicitaire** : vous pouvez le réinitialiser ou le supprimer dans les réglages d'Android (rubrique *Confidentialité* ou *Google* → *Annonces*, selon la version).
 - **Supprimer la publicité** : l'abonnement Premium retire la bannière.
@@ -102,11 +103,11 @@ L'Éditeur n'exploite **aucun serveur** pour l'Application et n'utilise **aucun 
 | Destinataire | Rôle | Données | Pays |
 |---|---|---|---|
 | Google (Play) | Vente et gestion de l'abonnement Premium | Données d'achat et de paiement, gérées par Google (§3.2) | Irlande, États-Unis |
-| Google (AdMob) | Publicité (version gratuite) | Données techniques (§3.3) | États-Unis, Irlande |
+| Google (AdMob) et ses partenaires publicitaires | Publicité (version gratuite) | Données techniques (§3.3) ; partenaires listés dans le formulaire de consentement | États-Unis, Irlande, autres pays selon les partenaires |
 | Google (Maps) | Affichage de la carte (Premium) | Données techniques (§3.4) | États-Unis, Irlande |
 | Komoot (Photon) | Recherche de ville (Premium) | Texte saisi, adresse IP (§3.5) | Allemagne |
 
-L'Éditeur ne vend pas vos données et ne les communique à aucun autre tiers.
+L'Éditeur ne vend pas vos données et ne les communique à aucun autre tiers. Les partenaires publicitaires de Google ne reçoivent que des données du module publicitaire de Google, jamais les données saisies dans l'Application.
 
 ---
 
@@ -168,4 +169,4 @@ Cette politique peut évoluer, par exemple si une fonction ou un prestataire cha
 
 ---
 
-*Dernière mise à jour : 5 décembre 2026*
+*Dernière mise à jour : 15 décembre 2026*

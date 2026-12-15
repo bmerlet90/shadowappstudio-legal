@@ -6,8 +6,8 @@ lang: en
 
 # Privacy Policy — Bodycount
 
-**Version**: 1.4  
-**Last updated**: 5 December 2026  
+**Version**: 1.5  
+**Last updated**: 15 December 2026  
 **Data controller**: Benjamin Merlet, sole proprietorship (micro-enterprise), trading as ShadowAppStudio  
 **Address**: 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET**: 133 276 840 00013  
@@ -22,7 +22,7 @@ lang: en
 - **Your intimate data stays on your phone.** Partners, dates, ratings, comments, photos, cities and preferences are saved only on your device. The Publisher has no access to them, and the App sends them to no server, neither its own nor Google's.
 - **No account to create.** The App asks for no email address, password or date of birth.
 - **Premium is bought on Google Play.** The subscription is tied to your Google account; the Publisher receives neither your name, your email address nor your payment details.
-- **The free version shows an advertising banner** (Google AdMob). Ads are not personalised. In the European Economic Area, the United Kingdom and Switzerland, a form first asks for your consent.
+- **The free version shows an advertising banner** (Google AdMob). Ads are not personalised. Google may use advertising partners, listed in its consent form. In the European Economic Area, the United Kingdom and Switzerland, this form first asks for your consent; if you refuse, Google may still show limited ads, or no ads.
 - **Premium shows no ads at all**: the advertising module is not even started.
 - **The App is for adults only** (18 and over).
 
@@ -71,7 +71,8 @@ What this means:
 - **Ads are not personalised**: they are not targeted using your interests, and, since the App is for adults only, ads aimed at an adult audience may be shown (for example for alcoholic drinks). Sexually explicit content remains prohibited by Google's rules.
 - **We pass no data entered in the App to Google** (partners, dates, photos, ratings, cities, etc.).
 - However, the mere fact that Google receives technical information from this App lets it know the App is installed on your device. If that bothers you, switch to Premium: no data is then sent to Google for advertising.
-- Google uses this data to serve and measure ads and to prevent fraud. It acts as a **separate data controller** for these purposes. See <https://policies.google.com/technologies/partner-sites> and <https://policies.google.com/privacy>.
+- Google uses this data to serve and measure ads and to prevent fraud. It acts as a **separate data controller** for these purposes.
+- **Advertising partners.** To select ads and bid on them, Google may use advertising partners (advertisers, buyers and technology providers), which may store or read information on your device. Google's consent form lists them and lets you accept or refuse them one by one ("Manage options"); it is available at any time from *Settings* → **Ad privacy** (see §4). See <https://policies.google.com/technologies/partner-sites> and <https://policies.google.com/privacy>.
 - **Legal basis:** your **consent** (Art. 6(1)(a) GDPR and the ePrivacy Directive), collected through a Google form in the European Economic Area, the United Kingdom and Switzerland. In other regions, the legitimate interest in funding the free App, in compliance with local law.
 
 ### 3.4 Map and location (Premium)
@@ -90,7 +91,7 @@ The Publisher runs **no server** for the App and uses **no audience-analytics or
 
 ## 4. Advertising: your choices
 
-- **Consent (European Economic Area, United Kingdom, Switzerland).** A form appears before the first ad. You may refuse: the App stays usable.
+- **Consent (European Economic Area, United Kingdom, Switzerland).** A Google form appears before the first ad. You may refuse everything, or accept only some purposes and some partners. The App stays usable either way. After a refusal, Google may still show **limited ads**: not personalised and without a device-specific identifier, using only the technical data needed to show them and to fight fraud (your IP address, for example). It may also show no ads at all.
 - **Change your choice at any time**: *Settings* (gear icon) → **Ad privacy**. This row only appears if your region requires it.
 - **Advertising ID**: you can reset or delete it in Android settings (*Privacy* or *Google* → *Ads*, depending on the version).
 - **Remove ads**: the Premium subscription removes the banner.
@@ -102,11 +103,11 @@ The Publisher runs **no server** for the App and uses **no audience-analytics or
 | Recipient | Role | Data | Country |
 |---|---|---|---|
 | Google (Play) | Sale and management of the Premium subscription | Purchase and payment data, handled by Google (§3.2) | Ireland, United States |
-| Google (AdMob) | Advertising (free version) | Technical data (§3.3) | United States, Ireland |
+| Google (AdMob) and its advertising partners | Advertising (free version) | Technical data (§3.3); partners listed in the consent form | United States, Ireland, other countries depending on the partners |
 | Google (Maps) | Map display (Premium) | Technical data (§3.4) | United States, Ireland |
 | Komoot (Photon) | City search (Premium) | Typed text, IP address (§3.5) | Germany |
 
-The Publisher does not sell your data and does not share it with any other third party.
+The Publisher does not sell your data and does not share it with any other third party. Google's advertising partners only receive data from Google's advertising module, never the data entered in the App.
 
 ---
 
@@ -168,4 +169,4 @@ This policy may change, for example if a feature or a provider changes. The vers
 
 ---
 
-*Last updated: 5 December 2026*
+*Last updated: 15 December 2026*

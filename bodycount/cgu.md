@@ -6,8 +6,8 @@ lang: fr
 
 # Conditions Générales d'Utilisation — Bodycount
 
-**Version** : 1.5  
-**Date d'entrée en vigueur** : 14 décembre 2026  
+**Version** : 1.6  
+**Date d'entrée en vigueur** : 15 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -79,7 +79,7 @@ Pour toute question, contactez l'Éditeur à : **contact@shadowappstudio.com**
 Les données de l'Application restent sur l'appareil jusqu'à leur suppression par l'utilisateur ou la désinstallation de l'Application. Elles ne sont pas incluses dans les sauvegardes Android : elles sont perdues en cas de changement d'appareil.
 
 ### 5.5 Publicité et traceurs
-La version gratuite de l'Application affiche une bannière publicitaire fournie par Google AdMob, qui utilise l'identifiant publicitaire de l'appareil. Les annonces ne sont pas personnalisées et, dans l'Espace économique européen, au Royaume-Uni et en Suisse, elles ne sont affichées qu'avec le consentement de l'utilisateur, modifiable à tout moment depuis les options de l'Application. L'abonnement Premium supprime la publicité. L'Application n'utilise aucun autre traceur.
+La version gratuite de l'Application affiche une bannière publicitaire fournie par Google AdMob, qui utilise l'identifiant publicitaire de l'appareil. Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires, listés dans son formulaire de consentement. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, ce formulaire demande le consentement de l'utilisateur avant la première annonce : l'utilisateur peut le refuser et l'Application reste utilisable (Google peut alors n'afficher que des annonces limitées, sans personnalisation, ou aucune annonce). Ce choix est modifiable à tout moment depuis les options de l'Application (*Confidentialité publicitaire*). L'abonnement Premium supprime la publicité. L'Application n'utilise aucun autre traceur.
 
 ### 5.6 Politique de confidentialité
 Les données traitées, leurs finalités, leurs destinataires et leurs durées de conservation sont détaillés dans la **Politique de confidentialité** de l'Application, qui fait partie intégrante des présentes CGU.
@@ -137,4 +137,4 @@ Conformément aux articles L. 611-1 et suivants du Code de la consommation, le c
 
 ---
 
-*Dernière mise à jour : 14 décembre 2026*
+*Dernière mise à jour : 15 décembre 2026*

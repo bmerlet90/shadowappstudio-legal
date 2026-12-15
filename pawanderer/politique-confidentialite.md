@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité — Pawanderer
 
-**Version** : 1.0  
-**Dernière mise à jour** : 13 décembre 2026  
+**Version** : 1.1  
+**Dernière mise à jour** : 15 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -21,7 +21,7 @@ lang: fr
 - **Aucun compte à créer.** L'Application ne demande ni adresse e-mail, ni mot de passe, ni nom réel.
 - **Votre position est utilisée pendant une balade**, y compris écran éteint, pour mesurer la distance et dessiner le tracé. Une notification l'indique tant que la balade est en cours.
 - **Quelques points de vos balades sont envoyés à des services de cartes et de météo** (OpenFreeMap, Open-Meteo et, en secours, Overpass), sans aucun identifiant, pour reconnaître le terrain, l'altitude, la météo et les lieux. Le fond de carte est affiché par Google Maps.
-- **Une bannière publicitaire** (Google AdMob) s'affiche en bas des écrans, sauf pendant une balade. Les annonces ne sont pas personnalisées. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement.
+- **Une bannière publicitaire** (Google AdMob) s'affiche en bas des écrans, sauf pendant une balade. Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement ; si vous refusez, Google peut encore afficher des annonces limitées, ou aucune annonce.
 - **La sauvegarde automatique d'Android** (dans votre compte Google) contient vos chiens et votre progression, **mais pas vos tracés GPS** ni la carte dévoilée.
 
 ---
@@ -107,6 +107,7 @@ Ce que cela implique :
 
 - **Les annonces ne sont pas personnalisées** : elles ne sont pas ciblées selon vos centres d'intérêt, et l'Application limite leur contenu aux annonces adaptées à tous les publics.
 - **Nous ne transmettons à Google aucune donnée de l'Application** : ni tracés, ni position GPS, ni données sur vos chiens.
+- **Partenaires publicitaires** : pour choisir les annonces et en enchérir, Google peut faire appel à des partenaires publicitaires (annonceurs, acheteurs et prestataires techniques), qui peuvent stocker des informations sur votre appareil ou y lire celles qui s'y trouvent. Le formulaire de consentement de Google en donne la liste (lien « Liste des partenaires ») et permet de les accepter ou de les refuser un par un (« Gérer les options ») ; vous le rouvrez depuis le menu (☰) de l'écran d'accueil → **Choix publicitaires** (§5).
 - Google utilise ces données pour diffuser et mesurer les annonces et pour prévenir la fraude, en tant que **responsable de traitement distinct**. Voir <https://policies.google.com/technologies/partner-sites> et <https://policies.google.com/privacy>.
 - **Base légale** : votre **consentement** (art. 6.1.a RGPD et directive ePrivacy), recueilli par un formulaire de Google dans l'Espace économique européen, au Royaume-Uni et en Suisse. Dans les autres régions, l'intérêt légitime de financer l'Application gratuite, dans le respect de la loi locale.
 
@@ -118,7 +119,7 @@ L'Éditeur n'exploite **aucun serveur** pour l'Application et n'utilise **aucun 
 
 ## 5. Publicité : vos choix
 
-- **Consentement (Espace économique européen, Royaume-Uni, Suisse).** Un formulaire s'affiche avant la première annonce. Vous pouvez refuser : l'Application reste utilisable.
+- **Consentement (Espace économique européen, Royaume-Uni, Suisse).** Un formulaire de Google s'affiche avant la première annonce. Vous pouvez tout refuser, ou n'accepter que certaines finalités et certains partenaires (« Gérer les options »). L'Application reste utilisable dans tous les cas. Après un refus, Google peut encore afficher des **annonces limitées** : sans personnalisation ni identifiant propre à l'appareil, avec seulement les données techniques nécessaires à leur affichage et à la lutte contre la fraude (adresse IP, par exemple). Il peut aussi n'afficher aucune annonce.
 - **Modifier votre choix à tout moment** : menu (☰) de l'écran d'accueil → **Choix publicitaires**. Cette entrée n'apparaît que si votre région l'impose.
 - **Identifiant publicitaire** : vous pouvez le réinitialiser ou le supprimer dans les réglages d'Android (rubrique *Confidentialité* ou *Google* → *Annonces*, selon la version).
 
@@ -148,7 +149,7 @@ L'Application ne demande ni l'appareil photo, ni le micro, ni les contacts, ni l
 | FOSSGIS e.V., Private.coffee (Overpass) | Terrain, en secours | Points du tracé arrondis, adresse IP (§4.3) | Allemagne, Autriche |
 | OpenMeteo GmbH (Open-Meteo) | Altitude et météo | Points du tracé arrondis, date du départ, adresse IP (§4.4) | Suisse |
 | Google (Maps) | Fond de carte | Données techniques, zones affichées (§4.5) | Irlande, États-Unis |
-| Google (AdMob) | Publicité | Données techniques et publicitaires (§4.6) | Irlande, États-Unis |
+| Google (AdMob) et ses partenaires publicitaires | Publicité | Données techniques et publicitaires (§4.6) ; partenaires listés et réglables dans le formulaire de consentement | Irlande, États-Unis ; partenaires : selon chacun |
 | Google (sauvegarde Android) | Sauvegarde de vos données, si vous l'avez activée | Voir §10 | Selon Google |
 
 L'Éditeur ne vend pas vos données et ne les communique à aucun autre tiers.
@@ -219,4 +220,4 @@ Cette politique peut évoluer, par exemple si une fonction ou un prestataire cha
 
 ---
 
-*Dernière mise à jour : 13 décembre 2026*
+*Dernière mise à jour : 15 décembre 2026*

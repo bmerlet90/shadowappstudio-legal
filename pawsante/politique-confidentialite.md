@@ -6,7 +6,7 @@ lang: fr
 
 # Politique de confidentialité de Pawsanté
 
-**Version** : 1.9  
+**Version** : 2.0  
 **Dernière mise à jour** : 15 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (ShadowAppStudio), Toulouse, France  
 **Contact** : contact@shadowappstudio.com
@@ -64,11 +64,11 @@ Elles peuvent concerner des personnes (vous, le vétérinaire) : une ordonnance,
 
 **Publicités non personnalisées.** L'Application demande des publicités non personnalisées : elles ne sont pas choisies d'après un profil de vos centres d'intérêt. Google traite néanmoins des données techniques pour les afficher.
 
-**À qui.** À Google. Le traitement est décrit par Google : [comment Google utilise les données des sites ou applications partenaires](https://policies.google.com/technologies/partner-sites) et [règles d'AdMob](https://support.google.com/admob/answer/6128543).
+**À qui.** À Google, qui diffuse les annonces. Pour choisir les annonces et en enchérir, Google peut faire appel à des **partenaires publicitaires** (annonceurs, acheteurs et prestataires techniques). Le formulaire de consentement de Google en donne la liste (lien « Liste des partenaires ») et permet de les accepter ou de les refuser un par un (« Gérer les options »). Le traitement est décrit par Google : [comment Google utilise les données des sites ou applications partenaires](https://policies.google.com/technologies/partner-sites) et [règles d'AdMob](https://support.google.com/admob/answer/6128543).
 
 **Vos choix.**
 
-- *Consentement (Espace économique européen, Royaume-Uni, Suisse).* Un formulaire de Google s'affiche avant la première annonce. Vous pouvez refuser : aucune annonce n'est alors affichée et l'Application reste utilisable.
+- *Consentement (Espace économique européen, Royaume-Uni, Suisse).* Un formulaire de Google s'affiche avant la première annonce. Vous pouvez tout refuser, ou n'accepter que certaines finalités et certains partenaires. L'Application reste utilisable dans tous les cas. Après un refus, Google peut encore afficher des **annonces limitées** : sans personnalisation ni identifiant propre à l'appareil, avec seulement les données techniques nécessaires à leur affichage et à la lutte contre la fraude (adresse IP, par exemple). Il peut aussi n'afficher aucune annonce.
 - *Modifier votre choix à tout moment* : icône « i » en haut de l'écran d'accueil (écran « À propos »), puis **Confidentialité publicitaire**. Cette ligne n'apparaît que si votre région l'impose.
 - *Identifiant publicitaire* : dans les réglages Android, vous pouvez le réinitialiser ou le supprimer (selon la version du système) et limiter la personnalisation des annonces.
 

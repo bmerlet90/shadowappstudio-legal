@@ -6,8 +6,8 @@ lang: fr
 
 # Conditions générales d'utilisation de Pawsanté
 
-**Version** : 1.5  
-**Date d'entrée en vigueur** : 14 décembre 2026
+**Version** : 1.6  
+**Date d'entrée en vigueur** : 15 décembre 2026
 
 ## 1. Éditeur
 
@@ -100,7 +100,7 @@ L'exactitude des données (dates, doses, noms de médicaments, numéros d'identi
 
 ## 8. Publicités
 
-L'Application affiche une bannière publicitaire fournie par **Google AdMob**. L'éditeur demande des publicités non personnalisées. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de Google demande votre consentement avant la première annonce : vous pouvez le refuser, l'Application reste utilisable (aucune annonce n'est alors affichée), et vous pouvez modifier votre choix à tout moment depuis l'écran « À propos » (icône « i » de l'écran d'accueil). Les annonceurs sont des tiers : l'éditeur n'est pas responsable du contenu des annonces ni des sites vers lesquels elles renvoient. L'Application ne vend aucun produit ni service.
+L'Application affiche une bannière publicitaire fournie par **Google AdMob**. L'éditeur demande des publicités non personnalisées. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire de Google demande votre consentement avant la première annonce : vous pouvez le refuser, l'Application reste utilisable (Google peut alors n'afficher que des annonces limitées, sans personnalisation, ou aucune annonce), et vous pouvez modifier votre choix à tout moment depuis l'écran « À propos » (icône « i » de l'écran d'accueil). Les annonceurs sont des tiers : l'éditeur n'est pas responsable du contenu des annonces ni des sites vers lesquels elles renvoient. L'Application ne vend aucun produit ni service.
 
 Le traitement de données lié à la publicité est décrit dans la [politique de confidentialité](politique-confidentialite.html).
 

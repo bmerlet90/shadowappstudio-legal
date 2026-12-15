@@ -6,7 +6,7 @@ lang: fr
 
 # Politique de confidentialité de Pawsanté
 
-**Version** : 2.0  
+**Version** : 2.1  
 **Dernière mise à jour** : 15 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (ShadowAppStudio), Toulouse, France  
 **Contact** : contact@shadowappstudio.com
@@ -76,7 +76,7 @@ Elles peuvent concerner des personnes (vous, le vétérinaire) : une ordonnance,
 
 ### 4.3 Numérisation de documents : Google Play Services
 
-La numérisation d'un document utilise le composant de numérisation de documents de Google Play Services (ML Kit). Le traitement des images se fait **sur votre appareil** et l'éditeur n'en reçoit rien. D'après les [conditions de ML Kit](https://developers.google.com/ml-kit/terms), ce composant peut toutefois contacter les serveurs de Google pour recevoir des mises à jour de modèles et des correctifs, et lui envoyer des mesures de performance et d'utilisation (pas vos images).
+La numérisation d'un document utilise le composant de numérisation de documents de Google Play Services (ML Kit). Le traitement des images se fait **sur votre appareil** et l'éditeur n'en reçoit rien. D'après les [conditions de ML Kit](https://developers.google.com/ml-kit/terms), ce composant peut toutefois contacter les serveurs de Google pour recevoir des mises à jour de modèles et des correctifs, et lui envoyer des mesures de performance et d'utilisation (pas vos images). D'après la [page de Google sur les données de ML Kit](https://developers.google.com/ml-kit/android-data-disclosure) (lue le 15/12/2026), ces mesures comprennent des informations sur l'appareil (fabricant, modèle, version du système), le nom et la version de l'Application, et des identifiants techniques (identifiant de l'appareil ou propre à l'installation), utilisés pour le diagnostic et les statistiques d'utilisation. Google indique les chiffrer pendant le transfert et ne pas les transmettre à des tiers.
 
 ### 4.4 Ce que vous partagez vous-même
 

@@ -4,10 +4,10 @@ title: "Politique de confidentialité"
 lang: fr
 ---
 
-# Politique de confidentialité — Bodycount
+# Politique de confidentialité — NightCount
 
-**Version** : 1.5  
-**Dernière mise à jour** : 15 décembre 2026  
+**Version** : 1.6  
+**Dernière mise à jour** : 17 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -30,7 +30,7 @@ lang: fr
 
 ## 2. Qui est responsable de vos données ?
 
-Bodycount (« l'Application ») est éditée par **Benjamin Merlet**, entrepreneur individuel (micro-entreprise) exerçant sous le nom commercial ShadowAppStudio, dont l'adresse et le numéro SIRET figurent en tête de ce document (« l'Éditeur »). Il est responsable du traitement des données décrites ci-dessous, à l'exception de celles que Google traite pour son propre compte (voir §3.2 et §3.3).
+NightCount (anciennement « Bodycount », « l'Application ») est éditée par **Benjamin Merlet**, entrepreneur individuel (micro-entreprise) exerçant sous le nom commercial ShadowAppStudio, dont l'adresse et le numéro SIRET figurent en tête de ce document (« l'Éditeur »). Il est responsable du traitement des données décrites ci-dessous, à l'exception de celles que Google traite pour son propre compte (voir §3.2 et §3.3).
 
 Pour toute question ou pour exercer vos droits : **contact@shadowappstudio.com**.
 

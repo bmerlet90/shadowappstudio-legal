@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Bodycount — Legal
+title: NightCount — Legal
 lang: fr
 ---
 
-# Bodycount
+# NightCount
 
 - [Politique de confidentialité](politique-confidentialite.html)
 - [Privacy Policy](privacy-policy.html)

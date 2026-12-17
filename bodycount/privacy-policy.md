@@ -4,10 +4,10 @@ title: "Privacy Policy"
 lang: en
 ---
 
-# Privacy Policy — Bodycount
+# Privacy Policy — NightCount
 
-**Version**: 1.5  
-**Last updated**: 15 December 2026  
+**Version**: 1.6  
+**Last updated**: 17 December 2026  
 **Data controller**: Benjamin Merlet, sole proprietorship (micro-enterprise), trading as ShadowAppStudio  
 **Address**: 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET**: 133 276 840 00013  
@@ -30,7 +30,7 @@ lang: en
 
 ## 2. Who is responsible for your data?
 
-Bodycount (the "App") is published by **Benjamin Merlet**, a sole proprietorship (micro-enterprise) trading as ShadowAppStudio, whose address and SIRET number are given at the top of this document (the "Publisher"). The Publisher is the data controller for the data described below, except for what Google processes for its own purposes (see §3.2 and §3.3).
+NightCount (formerly "Bodycount", the "App") is published by **Benjamin Merlet**, a sole proprietorship (micro-enterprise) trading as ShadowAppStudio, whose address and SIRET number are given at the top of this document (the "Publisher"). The Publisher is the data controller for the data described below, except for what Google processes for its own purposes (see §3.2 and §3.3).
 
 For any question, or to exercise your rights: **contact@shadowappstudio.com**.
 

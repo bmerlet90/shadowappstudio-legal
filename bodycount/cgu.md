@@ -4,10 +4,10 @@ title: "Conditions Générales d'Utilisation"
 lang: fr
 ---
 
-# Conditions Générales d'Utilisation — NightCount
+# Conditions Générales d'Utilisation — Bodycount
 
-**Version** : 1.7  
-**Date d'entrée en vigueur** : 17 décembre 2026  
+**Version** : 1.6  
+**Date d'entrée en vigueur** : 15 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -18,7 +18,7 @@ lang: fr
 
 ## 1. Présentation
 
-NightCount (anciennement « Bodycount », ci-après « l'Application ») est une application mobile Android permettant à ses utilisateurs de consigner, à titre strictement personnel et privé, des informations relatives à leurs relations intimes.
+Bodycount (ci-après « l'Application ») est une application mobile Android permettant à ses utilisateurs de consigner, à titre strictement personnel et privé, des informations relatives à leurs relations intimes.
 
 L'Application est éditée par Benjamin Merlet, entrepreneur individuel (micro-entreprise) exerçant sous le nom commercial ShadowAppStudio, dont l'adresse et le numéro SIRET figurent en tête du présent document (ci-après « l'Éditeur »).
 

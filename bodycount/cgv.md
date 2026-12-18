@@ -4,10 +4,10 @@ title: "Conditions Générales de Vente"
 lang: fr
 ---
 
-# Conditions Générales de Vente — NightCount Premium
+# Conditions Générales de Vente — Bodycount Premium
 
-**Version** : 1.5  
-**Date d'entrée en vigueur** : 17 décembre 2026  
+**Version** : 1.4  
+**Date d'entrée en vigueur** : 5 décembre 2026  
 **Éditeur** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -18,7 +18,7 @@ lang: fr
 
 ## 1. Objet
 
-Les présentes Conditions Générales de Vente (CGV) régissent la souscription au service payant **NightCount Premium** (ci-après « le Service ») proposé au sein de l'Application NightCount (anciennement « Bodycount »).
+Les présentes Conditions Générales de Vente (CGV) régissent la souscription au service payant **Bodycount Premium** (ci-après « le Service ») proposé au sein de l'Application Bodycount.
 
 Toute souscription au Service implique l'acceptation pleine et entière des présentes CGV ainsi que des Conditions Générales d'Utilisation.
 
@@ -26,7 +26,7 @@ Toute souscription au Service implique l'acceptation pleine et entière des pré
 
 ## 2. Description du Service Premium
 
-L'abonnement NightCount Premium donne accès aux fonctionnalités suivantes, non disponibles en version gratuite :
+L'abonnement Bodycount Premium donne accès aux fonctionnalités suivantes, non disponibles en version gratuite :
 
 - Accès aux statistiques complètes (graphiques mensuels, répartitions par sexe, ethnicité et kinks) ;
 - Accès à la carte interactive des partenaires ;

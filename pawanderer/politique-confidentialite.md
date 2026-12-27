@@ -6,7 +6,7 @@ lang: fr
 
 # Politique de confidentialité — Pawanderer
 
-**Version** : 1.2  
+**Version** : 1.3  
 **Dernière mise à jour** : 27 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
@@ -23,6 +23,7 @@ lang: fr
 - **Quelques points de vos balades sont envoyés à des services de cartes et de météo** (OpenFreeMap, Open-Meteo et, en secours, Overpass), sans aucun identifiant, pour reconnaître le terrain, l'altitude, la météo et les lieux. Le fond de carte est affiché par Google Maps.
 - **Une bannière publicitaire** (Google AdMob) s'affiche en bas des écrans, y compris pendant une balade. Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement ; si vous refusez, Google peut encore afficher des annonces limitées, ou aucune annonce.
 - **La sauvegarde automatique d'Android** (dans votre compte Google) contient vos chiens et votre progression, **mais pas vos tracés GPS** ni la carte dévoilée.
+- **La sauvegarde locale**, que vous lancez vous-même, crée un fichier qui contient toutes vos données, tracés GPS compris. L'Application ne l'envoie nulle part.
 
 ---
 
@@ -177,7 +178,9 @@ L'Éditeur ne vend pas vos données et ne les communique à aucun autre tiers.
 
 ---
 
-## 10. Sauvegarde Android
+## 10. Sauvegardes
+
+### Sauvegarde automatique d'Android
 
 Si la sauvegarde de votre téléphone dans votre compte Google est activée, Android y copie une partie des données de l'Application, pour les restaurer sur un nouvel appareil. L'Application en **exclut les positions** : tracés GPS, carte dévoilée et lieux proposés autour de votre départ habituel ne sont jamais envoyés dans cette sauvegarde.
 
@@ -186,6 +189,12 @@ La sauvegarde contient donc : vos chiens et leurs photos, votre profil, la progr
 Après une restauration sur un nouveau téléphone, vos chiens et leur progression reviennent, mais les tracés et la carte dévoilée sont perdus. Un **transfert direct** d'un téléphone à l'autre (par câble ou sans fil, sans passer par le cloud) copie en revanche toutes les données, positions comprises.
 
 L'Éditeur n'a aucun accès à cette sauvegarde et ne peut rien restaurer à votre place.
+
+### Sauvegarde locale
+
+L'écran « Sauvegarde » de l'Application permet d'enregistrer, seulement à votre demande, **toutes vos données** dans un fichier : chiens et photos, profil, progression, balades, **tracés GPS**, carte dévoilée et lieux proposés autour de votre départ habituel. Vous choisissez son emplacement ; s'il s'agit d'un dossier synchronisé avec un service en ligne, c'est ce service qui reçoit le fichier.
+
+Le fichier est chiffré (AES-256) avec un code à 4 chiffres que vous choisissez et que l'Éditeur ne connaît pas ; seuls la date de la sauvegarde et un numéro de version technique restent lisibles sans le code. Un code aussi court protège d'un regard indiscret, pas d'une personne déterminée qui aurait le fichier : ne le partagez pas. Il reste à son emplacement, même après la désinstallation de l'Application, jusqu'à ce que vous le supprimiez.
 
 ---
 

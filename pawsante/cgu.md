@@ -6,8 +6,8 @@ lang: fr
 
 # Conditions générales d'utilisation de Pawsanté
 
-**Version** : 1.6  
-**Date d'entrée en vigueur** : 15 décembre 2026
+**Version** : 1.7  
+**Date d'entrée en vigueur** : 27 décembre 2026
 
 ## 1. Éditeur
 
@@ -40,7 +40,7 @@ Pawsanté sert à organiser le suivi de santé de vos animaux, sur votre apparei
 - l'**archivage** d'un animal ;
 - l'**export** et l'**import** d'un animal sous la forme d'un fichier `.paw` ;
 - la création du **carnet de santé** d'un animal au format PDF (article 7) ;
-- l'**analyse d'une ordonnance photographiée par intelligence artificielle** (facultative, article 6) ;
+- l'**analyse d'une ordonnance (photo ou PDF) par intelligence artificielle** (facultative, article 6) ;
 - un **référentiel indicatif des vaccins** par espèce (article 5.2).
 
 L'Application fonctionne hors connexion. Seules l'affichage de publicités (article 8) et l'analyse d'ordonnance par intelligence artificielle (article 6) utilisent Internet.
@@ -80,9 +80,9 @@ L'exactitude des données (dates, doses, noms de médicaments, numéros d'identi
 
 ## 6. Analyse d'ordonnance par intelligence artificielle
 
-**Fonctionnement.** Si vous lancez l'analyse d'une ordonnance, la photo ou le scan choisi est envoyé par Internet au service **Gemini de Google**, qui en extrait des informations (animal, vétérinaire, date, médicaments, doses, durées). L'Application vous les présente, et vous demande de confirmer le vétérinaire et l'animal avant de les enregistrer. Cette fonction est **facultative** : rien n'est envoyé si vous ne la lancez pas. L'éditeur ne reçoit pas vos documents.
+**Fonctionnement.** Si vous lancez l'analyse d'une ordonnance, la photo, le scan ou le PDF choisi (toutes ses pages) est envoyé par Internet au service **Gemini de Google**, qui en extrait des informations (animal, vétérinaire, date, médicaments, doses, durées). L'Application vous les présente, et vous demande de confirmer le vétérinaire et l'animal avant de les enregistrer. Cette fonction est **facultative** : rien n'est envoyé si vous ne la lancez pas. L'éditeur ne reçoit pas vos documents.
 
-**Données personnelles.** Une ordonnance peut contenir des données personnelles (votre nom et votre adresse, ceux du vétérinaire). N'envoyez que des documents que vous avez le droit d'utiliser, et cadrez la photo sur ce qui est nécessaire. Le traitement par Google est décrit dans la [politique de confidentialité](politique-confidentialite.html).
+**Données personnelles.** Une ordonnance peut contenir des données personnelles (votre nom et votre adresse, ceux du vétérinaire). N'envoyez que des documents que vous avez le droit d'utiliser, et limitez-les à ce qui est nécessaire (cadrage de la photo, pages du PDF). Le traitement par Google est décrit dans la [politique de confidentialité](politique-confidentialite.html).
 
 **Fiabilité.** Le résultat peut être incomplet ou faux (écriture manuscrite mal lue, confusion de doses, d'unités ou de médicaments). **Vérifiez chaque information** en la comparant à l'ordonnance avant de l'enregistrer. L'éditeur ne garantit pas l'exactitude de l'analyse.
 

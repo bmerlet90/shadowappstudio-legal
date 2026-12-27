@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité de Pawsanté
 
-**Version** : 2.1  
-**Dernière mise à jour** : 15 décembre 2026  
+**Version** : 2.2  
+**Dernière mise à jour** : 27 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (ShadowAppStudio), Toulouse, France  
 **Contact** : contact@shadowappstudio.com
 
@@ -44,13 +44,13 @@ Elles peuvent concerner des personnes (vous, le vétérinaire) : une ordonnance,
 
 **Quand.** Seulement si vous lancez l'analyse d'une ordonnance. Rien n'est envoyé autrement. Avant le premier envoi, l'Application vous indique ce qui part chez Google et vous demande de confirmer ; si vous annulez, rien n'est envoyé.
 
-**Quoi.** L'image de l'ordonnance (photo ou scan que vous avez choisi) et une consigne technique. L'image peut contenir des données personnelles (votre nom, votre adresse, l'identité du vétérinaire, le nom de l'animal).
+**Quoi.** Le document que vous avez choisi (photo, scan ou fichier PDF de l'ordonnance, avec toutes ses pages) et une consigne technique. Ce document peut contenir des données personnelles (votre nom, votre adresse, l'identité du vétérinaire, le nom de l'animal).
 
-**À qui.** À Google (service Gemini API, modèle `gemini-3.5-flash-lite`), par une connexion directe de votre appareil. L'éditeur ne reçoit ni l'image ni le résultat. Google peut traiter les données hors de l'Union européenne, notamment aux États-Unis, avec les garanties décrites dans ses documents.
+**À qui.** À Google (service Gemini API, modèle `gemini-3.5-flash-lite`), par une connexion directe de votre appareil. L'éditeur ne reçoit ni le document ni le résultat. Google peut traiter les données hors de l'Union européenne, notamment aux États-Unis, avec les garanties décrites dans ses documents.
 
 **Comment Google les utilise.** L'éditeur utilise le service **payant** de l'API Gemini (facturation activée sur son projet). Selon les conditions de l'API Gemini (en vigueur depuis le 23 mars 2026, consultées le 15/12/2026, [aistudio.google.com/docs/terms](https://aistudio.google.com/docs/terms)) :
 
-- Google traite les images pour fournir le service, selon ses conditions de sous-traitance des données (*Data Processing Addendum*), et **ne s'en sert pas pour améliorer ses produits**.
+- Google traite les documents pour fournir le service, selon ses conditions de sous-traitance des données (*Data Processing Addendum*), et **ne s'en sert pas pour améliorer ses produits**.
 - Google conserve les requêtes et les réponses pendant une durée limitée, uniquement pour détecter et prévenir les abus, pour la sécurité du service et pour d'éventuelles obligations légales ou réglementaires. Ces conditions n'indiquent pas de durée précise.
 - Ces données peuvent être stockées temporairement ou mises en cache dans tout pays où Google ou ses prestataires disposent d'installations.
 
@@ -80,7 +80,9 @@ La numérisation d'un document utilise le composant de numérisation de document
 
 ### 4.4 Ce que vous partagez vous-même
 
-Quand vous exportez un animal (fichier `.paw`), l'enregistrez ou le partagez par une application de votre choix, vous décidez du destinataire. Le fichier contient les données de l'animal et ses pièces jointes, **sans chiffrement**. Les scans de ses papiers d'identité, qui portent souvent le nom et l'adresse du propriétaire, n'y figurent que si vous répondez « Avec les papiers » à la question posée avant l'export.
+**Vers l'Application.** Quand vous partagez un PDF vers Pawsanté depuis une autre application (par exemple votre messagerie), l'Application en fait une copie sur votre appareil. Elle n'accède qu'à ce fichier, pas à votre messagerie. Il n'est envoyé à Google que si vous lancez son analyse (article 4.1).
+
+**Depuis l'Application.** Quand vous exportez un animal (fichier `.paw`), l'enregistrez ou le partagez par une application de votre choix, vous décidez du destinataire. Le fichier contient les données de l'animal et ses pièces jointes, **sans chiffrement**. Les scans de ses papiers d'identité, qui portent souvent le nom et l'adresse du propriétaire, n'y figurent que si vous répondez « Avec les papiers » à la question posée avant l'export.
 
 Il en va de même pour le carnet de santé d'un animal (fichier PDF), que l'Application crée sur votre appareil, sans service en ligne, puis enregistre dans le dossier que vous choisissez ou partage par l'application de votre choix. Il reprend l'identité de l'animal, son vétérinaire référent et ses soins, **sans chiffrement**. Les frais des visites et les scans de ses papiers d'identité n'y figurent que si vous cochez les cases correspondantes, décochées à chaque ouverture, avant sa création.
 
@@ -91,7 +93,7 @@ Il en va de même pour le carnet de santé d'un animal (fichier PDF), que l'Appl
 | Notifications, alarmes exactes, démarrage de l'appareil, vibration | Programmer et conserver les rappels de rendez-vous, de vaccins et d'antiparasitaires, de prises de médicaments et de fin de traitement (notifications locales, sans serveur) |
 | Internet | Publicité et analyse d'ordonnance |
 | Appareil photo | Photographier un animal, une ordonnance, une analyse ou un papier d'identité de l'animal |
-| Accès aux fichiers et photos | Joindre une photo, une ordonnance, une analyse ou un papier d'identité, exporter et importer un `.paw`, enregistrer le carnet de santé en PDF |
+| Accès aux fichiers et photos | Joindre une photo, une ordonnance, une analyse ou un papier d'identité, recevoir un PDF partagé par une autre application, exporter et importer un `.paw`, enregistrer le carnet de santé en PDF |
 | Identifiant publicitaire | Utilisé par le module publicitaire de Google (article 4.2) |
 
 L'Application n'a pas de notification envoyée à distance. Elle ne demande ni l'accès au microphone ni l'affichage par-dessus les autres applications.

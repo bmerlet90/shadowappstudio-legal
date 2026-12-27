@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité — Pawanderer
 
-**Version** : 1.1  
-**Dernière mise à jour** : 15 décembre 2026  
+**Version** : 1.2  
+**Dernière mise à jour** : 27 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (micro-entreprise), nom commercial ShadowAppStudio  
 **Adresse** : 98 rue des Fontaines, Appartement 03, 31300 Toulouse, France  
 **SIRET** : 133 276 840 00013  
@@ -21,7 +21,7 @@ lang: fr
 - **Aucun compte à créer.** L'Application ne demande ni adresse e-mail, ni mot de passe, ni nom réel.
 - **Votre position est utilisée pendant une balade**, y compris écran éteint, pour mesurer la distance et dessiner le tracé. Une notification l'indique tant que la balade est en cours.
 - **Quelques points de vos balades sont envoyés à des services de cartes et de météo** (OpenFreeMap, Open-Meteo et, en secours, Overpass), sans aucun identifiant, pour reconnaître le terrain, l'altitude, la météo et les lieux. Le fond de carte est affiché par Google Maps.
-- **Une bannière publicitaire** (Google AdMob) s'affiche en bas des écrans, sauf pendant une balade. Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement ; si vous refusez, Google peut encore afficher des annonces limitées, ou aucune annonce.
+- **Une bannière publicitaire** (Google AdMob) s'affiche en bas des écrans, y compris pendant une balade. Les annonces ne sont pas personnalisées. Google peut faire appel à des partenaires publicitaires. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, un formulaire vous demande d'abord votre consentement ; si vous refusez, Google peut encore afficher des annonces limitées, ou aucune annonce.
 - **La sauvegarde automatique d'Android** (dans votre compte Google) contient vos chiens et votre progression, **mais pas vos tracés GPS** ni la carte dévoilée.
 
 ---
@@ -96,7 +96,7 @@ Les écrans « Ma carte », la balade en cours et la fiche d'une balade affichen
 
 ### 4.6 Publicité : Google AdMob
 
-L'Application affiche une bannière fournie par **Google AdMob** (Google Ireland Limited pour l'Espace économique européen, Google LLC ailleurs), sauf pendant une balade en cours. Pour la diffuser, le module publicitaire de Google collecte automatiquement, depuis votre appareil :
+L'Application affiche une bannière fournie par **Google AdMob** (Google Ireland Limited pour l'Espace économique européen, Google LLC ailleurs), y compris pendant une balade en cours. Pour la diffuser, le module publicitaire de Google collecte automatiquement, depuis votre appareil :
 
 - votre adresse IP, dont Google peut déduire une position approximative ;
 - l'identifiant publicitaire Android (ou un identifiant propre à l'application s'il est supprimé) ;

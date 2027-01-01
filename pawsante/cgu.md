@@ -6,8 +6,8 @@ lang: fr
 
 # Conditions générales d'utilisation de Pawsanté
 
-**Version** : 1.7  
-**Date d'entrée en vigueur** : 27 décembre 2026
+**Version** : 1.8  
+**Date d'entrée en vigueur** : 30 décembre 2026
 
 ## 1. Éditeur
 
@@ -126,6 +126,8 @@ Les noms de vaccins, de laboratoires et de services (par exemple Google) cités 
 ## 11. Disponibilité et évolutions
 
 L'Application est fournie « en l'état ». L'éditeur ne garantit pas qu'elle soit disponible en permanence ni sans erreur. Il peut la faire évoluer, la mettre à jour par le Google Play Store, ou en suspendre ou en arrêter tout ou partie. Les mises à jour ne sont pas automatiques si vous les avez désactivées sur votre appareil.
+
+**Mises à jour obligatoires.** Quand une nouvelle version est disponible sur le Google Play Store, l'Application installée depuis ce store peut vous demander de l'installer avant de continuer à l'utiliser. Vos données enregistrées sur l'appareil sont conservées. Sans connexion, l'Application reste utilisable.
 
 ## 12. Responsabilité
 

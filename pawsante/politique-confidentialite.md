@@ -6,8 +6,8 @@ lang: fr
 
 # Politique de confidentialité de Pawsanté
 
-**Version** : 2.2  
-**Dernière mise à jour** : 27 décembre 2026  
+**Version** : 2.3  
+**Dernière mise à jour** : 30 décembre 2026  
 **Responsable du traitement** : Benjamin Merlet, entrepreneur individuel (ShadowAppStudio), Toulouse, France  
 **Contact** : contact@shadowappstudio.com
 
@@ -85,6 +85,10 @@ La numérisation d'un document utilise le composant de numérisation de document
 **Depuis l'Application.** Quand vous exportez un animal (fichier `.paw`), l'enregistrez ou le partagez par une application de votre choix, vous décidez du destinataire. Le fichier contient les données de l'animal et ses pièces jointes, **sans chiffrement**. Les scans de ses papiers d'identité, qui portent souvent le nom et l'adresse du propriétaire, n'y figurent que si vous répondez « Avec les papiers » à la question posée avant l'export.
 
 Il en va de même pour le carnet de santé d'un animal (fichier PDF), que l'Application crée sur votre appareil, sans service en ligne, puis enregistre dans le dossier que vous choisissez ou partage par l'application de votre choix. Il reprend l'identité de l'animal, son vétérinaire référent et ses soins, **sans chiffrement**. Les frais des visites et les scans de ses papiers d'identité n'y figurent que si vous cochez les cases correspondantes, décochées à chaque ouverture, avant sa création.
+
+### 4.5 Mises à jour : Google Play
+
+À son ouverture et à chaque retour à l'écran, l'Application demande au Google Play Store de votre appareil si une version plus récente existe. D'après la [documentation de Google](https://developer.android.com/guide/playcore/in-app-updates) (lue le 30/12/2026), Google traite pour cela des informations sur l'appareil, la version de l'Application et la liste de ses modules installés, uniquement pour savoir si une mise à jour est disponible et quelle est sa taille. Google indique les chiffrer, ne pas les transmettre à des tiers et les supprimer après une durée fixe. Aucune donnée de vos animaux n'est transmise et l'éditeur ne reçoit rien.
 
 ## 5. Autorisations demandées par l'Application
 
